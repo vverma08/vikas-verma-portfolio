@@ -1,80 +1,40 @@
-👋 Hi, I'm Vikas Verma
-💻 Developer | Next.js Enthusiast | Tech Explorer
+# Vikas Verma — Developer Portfolio
 
-Welcome to my personal portfolio repository!
+A dark, responsive portfolio built with Next.js App Router, React and custom CSS. It is configured for static export and can be deployed to Vercel, Netlify or any static host.
 
-This project represents my journey as a developer, showcasing my technical skills, projects, experience, and passion for building modern web applications.
+## Before publishing — personalize these details
 
-🚀 About This Project
+1. In `app/page.tsx`, replace `YOUR_EMAIL@example.com` with your professional email address.
+2. Replace `https://github.com/your-github-username` with your actual GitHub profile URL.
+3. Add your current employer, exact job title, and employment dates in the `experience` array. The current wording intentionally avoids inventing employer or date details.
+4. Review the Antre, GVMS and Asin descriptions. Add accurate project details, screenshots and public links where available. The current descriptions are intentionally general because detailed project briefs and URLs were not available.
+5. Add your resume PDF as `public/Vikas-Verma-Resume.pdf`, then add a resume link/button to the page if desired.
+6. Confirm that Sysnova CRM is publicly viewable and that you are permitted to showcase it. The CRM URL is included as a project link.
+7. Verify all technologies and learning-status labels before publishing.
 
-My personal portfolio website is designed to introduce who I am, highlight my work, and provide a platform to connect with me.
+## Run locally
 
-🛠️ Tech Stack
-Framework: Next.js
-Language: JavaScript / TypeScript
-Styling: CSS / Tailwind CSS
-Frontend: React.js
-Version Control: Git & GitHub
-✨ Features
-Modern and responsive design
-About Me section
-Skills and technologies
-Featured projects
-Contact section
-Smooth navigation
-Optimized performance
-📂 Project Structure
-text
-vikas-verma-portfolio/
-├── public/
-├── src/
-│   ├── app/
-│   ├── components/
-│   └── styles/
-├── package.json
-├── next.config.ts
-└── README.md
-
-
-Note: The structure may vary depending on your Next.js setup.
-
-⚙️ Getting Started
-
-Clone the repository:
-
-bash
-git clone https://github.com/YOUR_USERNAME/vikas-verma-portfolio.git
-
-
-Navigate to the project:
-
-bash
-cd vikas-verma-portfolio
-
-
-Install dependencies:
-
-bash
+```bash
 npm install
-
-
-Start the development server:
-
-bash
 npm run dev
+```
 
+Open http://localhost:3000.
 
-Open http://localhost:3000 in your browser.
+## Build for deployment
 
-🌐 Live Demo
+```bash
+npm run build
+```
 
-Coming Soon!
+Because `next.config.ts` enables static export, the production website is generated in `out/`.
 
-📬 Connect With Me
-GitHub: https://github.com/YOUR_USERNAME
-LinkedIn: [Add your LinkedIn URL]
-Portfolio: Coming Soon!
+## Deploy to Vercel
 
-⭐ If you like my work, feel free to explore my repositories.
+1. Create a GitHub repository and push this project.
+2. Sign in to Vercel using GitHub.
+3. Import the repository.
+4. Keep the framework preset as Next.js and deploy.
+5. Vercel will provide a public URL such as `https://your-project.vercel.app`.
 
-Made with ❤️ using Next.js
+No environment variables are required for this static portfolio.
