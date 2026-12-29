@@ -48,11 +48,11 @@ tsconfig.json            # TypeScript configuration
 - [x] Self-hosted fonts via `next/font/google`, custom favicon, and Open Graph image
 - [x] Resume PDF added at `public/Vikas-Verma-Resume.pdf` with Download buttons in Hero and Contact
 - [x] Draft TODO notes removed from public project cards
+- [x] Deployed live on Vercel (`https://vikas-verma-portfolio-lg7n.vercel.app`) with `metadataBase` configured
 
 ### Remaining (needs your input/files)
 - [ ] **Review public resume privacy** (consider omitting your personal phone number from `public/Vikas-Verma-Resume.pdf` if you prefer email-first contact).
 - [ ] **Confirm public visibility/permission** for linked live client/employer URLs (`crm.sysnovatech.com`, `app.sysnovatech.com`, `sysnovatech.com`, `atr.const-ant.com`, `community.nasscom.in`, `nasscom.in`, `geostat.in`, `skillexpress.in`).
-- [ ] **Set `metadataBase` once deployed** in `app/layout.tsx` (e.g., `metadataBase: new URL('https://your-domain.com')`) so Open Graph/Twitter image URLs resolve to your live domain.
 
 ## Requirements
 

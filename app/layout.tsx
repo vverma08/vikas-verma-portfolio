@@ -34,6 +34,7 @@ const themeInitScript = `
 `;
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://vikas-verma-portfolio-lg7n.vercel.app'),
   title: 'Vikas Verma | Full-Stack Developer & AI Engineer',
   description:
     'Portfolio of Vikas Verma — Full-Stack Developer specializing in Laravel, Symfony, Drupal, React, Next.js, Docker, cloud infrastructure and Python-powered AI solutions.',
@@ -53,6 +54,7 @@ export const metadata: Metadata = {
     title: 'Vikas Verma | Full-Stack Developer & AI Engineer',
     description:
       'Building scalable web platforms, modern frontends, cloud infrastructure and AI-powered systems.',
+    url: 'https://vikas-verma-portfolio-lg7n.vercel.app',
     type: 'website',
     locale: 'en_US',
   },
