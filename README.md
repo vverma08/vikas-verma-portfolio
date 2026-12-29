@@ -48,7 +48,7 @@ tsconfig.json            # TypeScript configuration
 - [x] Self-hosted fonts via `next/font/google`, custom favicon, and Open Graph image
 - [x] Resume PDF added at `public/Vikas-Verma-Resume.pdf` with Download buttons in Hero and Contact
 - [x] Draft TODO notes removed from public project cards
-- [x] Deployed live on Vercel (`https://vikas-verma-portfolio-lg7n.vercel.app`) with `metadataBase` configured
+- [x] Deployed live on Vercel (`https://vikas-verma-portfolio.vercel.app`) with `metadataBase` and Vercel Web Analytics configured
 
 ### Remaining (needs your input/files)
 - [ ] **Review public resume privacy** (consider omitting your personal phone number from `public/Vikas-Verma-Resume.pdf` if you prefer email-first contact).

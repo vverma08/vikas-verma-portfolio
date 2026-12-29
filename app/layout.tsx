@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { Analytics } from '@vercel/analytics/next';
 import { DM_Mono, DM_Sans, Manrope } from 'next/font/google';
 import './globals.css';
 
@@ -34,7 +35,7 @@ const themeInitScript = `
 `;
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://vikas-verma-portfolio-lg7n.vercel.app'),
+  metadataBase: new URL('https://vikas-verma-portfolio.vercel.app'),
   title: 'Vikas Verma | Full-Stack Developer & AI Engineer',
   description:
     'Portfolio of Vikas Verma — Full-Stack Developer specializing in Laravel, Symfony, Drupal, React, Next.js, Docker, cloud infrastructure and Python-powered AI solutions.',
@@ -54,7 +55,7 @@ export const metadata: Metadata = {
     title: 'Vikas Verma | Full-Stack Developer & AI Engineer',
     description:
       'Building scalable web platforms, modern frontends, cloud infrastructure and AI-powered systems.',
-    url: 'https://vikas-verma-portfolio-lg7n.vercel.app',
+    url: 'https://vikas-verma-portfolio.vercel.app',
     type: 'website',
     locale: 'en_US',
   },
@@ -77,7 +78,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
